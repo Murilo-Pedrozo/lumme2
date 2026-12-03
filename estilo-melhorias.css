@@ -5,13 +5,6 @@
    ========================================================== */
 
 /* ---------- Fontes ---------- */
-@font-face {
-    font-family: 'Literaturnaya';
-    src: url('literaturnaya-regular/Literaturnaya%20Regular.ttf') format('truetype');
-    font-weight: normal;
-    font-style: normal;
-    font-display: swap;
-}
 
 body { font-family: 'Montserrat', system-ui, sans-serif; }
 
@@ -21,7 +14,7 @@ h1,
 .portfolio h2,
 .feedbacks h2,
 .instagram h2 {
-    font-family: 'Literaturnaya', Georgia, serif;
+    font-family: 'Cormorant Garamond', Georgia, serif;
 }
 
 html { scroll-padding-top: 80px; }
@@ -281,10 +274,10 @@ a.link-servico { display: inline-block; margin-top: 14px; color: #a8265f; font-w
 
 /* Como funciona */
 .como { background: #d6d4d4; padding: clamp(60px, 8vw, 110px) 8%; }
-.como h2 { text-align: center; color: #c03d76; font-family: 'Literaturnaya', Georgia, serif; font-size: clamp(32px, 4.5vw, 52px); font-weight: 400; margin-bottom: clamp(36px, 5vw, 60px); }
+.como h2 { text-align: center; color: #c03d76; font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(32px, 4.5vw, 52px); font-weight: 400; margin-bottom: clamp(36px, 5vw, 60px); }
 .como-lista { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 32px; list-style: none; max-width: 1200px; margin: 0 auto; }
 .como-lista li { border-top: 1px solid rgba(0,0,0,.35); padding-top: 20px; }
-.como-num { font-family: 'Literaturnaya', Georgia, serif; font-size: 44px; color: #c03d76; line-height: 1; }
+.como-num { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 44px; color: #c03d76; line-height: 1; }
 .como-lista h3 { font-size: 18px; font-weight: 600; margin: 14px 0 8px; }
 .como-lista p { line-height: 1.6; color: #2b2b2b; }
 .como-cta { text-align: center; margin-top: 48px; }
@@ -306,3 +299,6 @@ button.fechar-modal { background: none; border: 0; padding: 0; }
 .como-lista { grid-template-columns: repeat(3, 1fr); gap: 48px 32px; }
 @media (max-width: 900px) { .como-lista { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 560px) { .como-lista { grid-template-columns: 1fr; } }
+
+/* Sobe o botão do WhatsApp para não ficar atrás do selo da Netlify (canto inferior direito) */
+.whatsapp-float { bottom: calc(76px + env(safe-area-inset-bottom, 0px)); }
