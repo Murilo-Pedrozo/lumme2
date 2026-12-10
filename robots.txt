@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lummest.com.br/sitemap.xml
